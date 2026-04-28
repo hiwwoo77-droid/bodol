@@ -1,0 +1,23 @@
+
+      <svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="bg" x1="120" y1="30" x2="760" y2="680" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#3E2550"/>
+            <stop offset="1" stop-color="#130F18"/>
+          </linearGradient>
+          <radialGradient id="light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 238) rotate(90) scale(180)">
+            <stop stop-color="#FFF1A6"/>
+            <stop offset="0.55" stop-color="#FFD56A" stop-opacity="0.7"/>
+            <stop offset="1" stop-color="#FFD56A" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="900" height="700" rx="42" fill="url(#bg)"/>
+        <rect width="900" height="700" rx="42" fill="url(#light)"/>
+        <rect x="180" y="508" width="540" height="26" rx="13" fill="#5A3A31"/>
+        <rect x="418" y="188" width="64" height="280" rx="30" fill="#8C653E"/>
+        <path d="M315 296C356 210 416 164 450 142C485 164 545 210 585 296C545 321 497 338 450 338C403 338 355 321 315 296Z" fill="#EBC275"/>
+        <path d="M352 286C381 231 421 194 450 176C480 194 520 231 548 286C518 300 485 308 450 308C415 308 383 300 352 286Z" fill="#FFF2C3"/>
+        <circle cx="450" cy="264" r="72" fill="#FFF2C6" opacity="0.55"/>
+        <path d="M280 526C320 458 383 404 450 404C517 404 580 458 620 526H280Z" fill="#2A1B22" opacity="0.5"/>
+      </svg>
+    

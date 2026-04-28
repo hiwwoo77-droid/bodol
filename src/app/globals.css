@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/* =============================================================================
+   Tailwind v4 Theme Configuration
+   ============================================================================= */
+@theme {
+  /* -- Brand Colors -- */
+  --color-brand-50: #fbf7ff;
+  --color-brand-100: #f5eeff;
+  --color-brand-200: #eadcff;
+  --color-brand-300: #d4bafc;
+  --color-brand-400: #ba8cf4;
+  --color-brand-500: #9a5ee5;
+  --color-brand-600: #8346d1;
+  --color-brand-700: #6632a8;
+  --color-brand-800: #48256f;
+  --color-brand-900: #2e1848;
+  --color-brand-950: #1a0d2b;
+
+  /* -- Font Family --
+   * `--font-sans` is injected by `next/font/google` in layout.tsx.
+   * If the designer adds a display font for headings, expose it as
+   * `--font-display` here too and apply via `font-[var(--font-display)]`.
+   */
+  --font-sans: "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Iowan Old Style", "Nanum Myeongjo", "Times New Roman", serif;
+
+  /* -- Animations -- */
+  --animate-fade-in: fadeIn 0.8s ease-out forwards;
+  --animate-slide-up: slideUp 0.6s ease-out forwards;
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    0% {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* =============================================================================
+   Base Styles
+   ============================================================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#050505] text-[#f3eadf] antialiased;
+  background-image:
+    radial-gradient(circle at top center, rgba(245, 204, 135, 0.16), transparent 22%),
+    radial-gradient(circle at top right, rgba(160, 121, 228, 0.1), transparent 18%),
+    linear-gradient(180deg, #050505 0%, #0a090a 40%, #130d12 100%);
+}
+
+/* Selection color */
+::selection {
+  @apply bg-brand-200 text-brand-900;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.gold-glow {
+  color: #f6deb0;
+  text-shadow:
+    0 0 10px rgba(244, 206, 137, 0.32),
+    0 0 24px rgba(244, 206, 137, 0.2),
+    0 0 40px rgba(244, 206, 137, 0.12);
+}
+
+.paper-card {
+  background:
+    linear-gradient(180deg, rgba(246, 233, 210, 0.98), rgba(227, 207, 176, 0.94));
+  color: #221718;
+  box-shadow:
+    inset 0 0 0 1px rgba(116, 87, 54, 0.28),
+    0 24px 50px rgba(0, 0, 0, 0.24);
+}
